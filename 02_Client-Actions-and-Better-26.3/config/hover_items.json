@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "hoverScale": 1.2013899,
+  "hoverSpeed": 0.10033671,
+  "pickupAnimation": true,
+  "pickupSpeed": 0.05,
+  "bounce": false,
+  "bounceAmount": 0.021466471,
+  "bounceDurationMs": 100
+}

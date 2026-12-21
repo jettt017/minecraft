@@ -1,0 +1,14 @@
+{
+  "apiUrl": "https://cloakmc.com",
+  "websiteUrl": "https://cloakmc.com",
+  "showOtherCapes": true,
+  "showOwnCape": true,
+  "showErrorToasts": true,
+  "showOwnNameTag": true,
+  "showCustomSkins": true,
+  "premiumCapeWave": false,
+  "showAuras": true,
+  "auraDistance": 32,
+  "auraParticleBudget": 600,
+  "cacheSizeMb": 64
+}

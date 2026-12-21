@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "save_enabled_state": false,
+  "keyboard_textured": false,
+  "hud_render_options": {
+    "keyboard_x": 55,
+    "keyboard_y": 15,
+    "keyboard_scale": 0.25,
+    "function_visible": false,
+    "mid_visible": false,
+    "numpad_visible": false
+  }
+}

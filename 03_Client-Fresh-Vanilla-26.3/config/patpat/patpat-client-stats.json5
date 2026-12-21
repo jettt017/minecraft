@@ -1,0 +1,46 @@
+{
+  "totalPatsCounter": {
+    "pats": 144
+  },
+  "entities": {
+    "minecraft:cat": {
+      "pats": 2
+    },
+    "minecraft:wandering_trader": {
+      "pats": 15
+    },
+    "minecraft:player": {
+      "pats": 6
+    },
+    "minecraft:pig": {
+      "pats": 8
+    },
+    "minecraft:sheep": {
+      "pats": 4
+    },
+    "minecraft:skeleton_horse": {
+      "pats": 7
+    },
+    "minecraft:trader_llama": {
+      "pats": 36
+    },
+    "minecraft:villager": {
+      "pats": 1
+    },
+    "minecraft:sulfur_cube": {
+      "pats": 9
+    },
+    "minecraft:cow": {
+      "pats": 33
+    },
+    "minecraft:spider": {
+      "pats": 5
+    },
+    "minecraft:zombie": {
+      "pats": 2
+    },
+    "minecraft:bee": {
+      "pats": 3
+    }
+  }
+}

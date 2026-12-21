@@ -1,0 +1,5 @@
+{
+    redWhenDisableInterpolation: true,
+    greenWhenEnabled: false,
+    yellowWhenBlockDelay: false
+}

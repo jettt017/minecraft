@@ -1,0 +1,13 @@
+{
+    gameplay: {
+        itemTransforms: "disable",
+        objectPhysics: "disable",
+        screenShake: "disable",
+        throwingAnimation: "default"
+    },
+    compatibility: {
+        refinedBuckets: "disable",
+        shubaTotem: "disable",
+        freshEndCrystal: "disable"
+    }
+}

@@ -1,0 +1,23 @@
+{
+	"credit": "Created by FreshLX for Fresh Animations",
+	"animations": [
+		{
+			"mushroom1.visible": "varb.is_bogged && mushrooms.visible",
+			"mushroom2.visible": "varb.is_bogged && mushrooms.visible",
+			"mushroom3.visible": "varb.is_bogged && mushrooms.visible",
+			"mushroom2.ry": "torad( -60*sin(var.r*3) )",
+			"mushroom1.rx": "torad(-25+25*sin(var.r*1.5) ) +(-cos(-pi/3+var.ls*2) -0.5 )*0.1*limb_speed",
+			"mushroom2.rx": "torad(  5-10*sin(var.r*2.3) ) +( cos(  var.ls*2) -2 )*0.2*limb_speed",
+			"mushroom3.rx": "-0.25-0.25*sin(var.r*1.3) +(-cos(  var.ls*2) -0.5 )*0.2*limb_speed",
+			"mushroom1.rz": "torad( 5-15*cos(var.r*2) )",
+			"mushroom2.rz": "torad(-5+10*sin(var.r  ) ) +(-cos(var.ls*2) -sin(var.ls) )*0.05*limb_speed",
+			"mushroom1.tx": "-0.3-1  *cos(var.r*2  ) +2.85",
+			"mushroom2.tx": " 0.5-0.5*sin(var.r  ) -3.25",
+			"mushroom3.tx": "-0.5-0.5*sin(var.r*1.3) -1.9",
+			"mushroom3.ry": "-0.5-0.5*sin(var.r*1.3)",
+			"mushroom1.ty": "-torad(-25+25*sin(var.r*1.5) )/3 -31.25",
+			"mushroom1.tz": "-torad(-25+25*sin(var.r*1.5) )/3 +2.85",
+			"mushroom2.tz": "-torad(  5-10*sin(var.r  ) )*2 -2.65"
+		}
+	]
+}

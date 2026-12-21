@@ -1,0 +1,22 @@
+{
+	"messageSoundEffect": {
+		"id": "message",
+		"soundEvent": "minecraft:block.note_block.hat",
+		"shouldPlay": true,
+		"pitch": 2.0,
+		"volume": 0.1
+	},
+	"mentionSoundEffect": {
+		"id": "mention",
+		"soundEvent": "minecraft:block.note_block.chime",
+		"shouldPlay": true,
+		"pitch": 1.8,
+		"volume": 0.9
+	},
+	"mentionKeywords": [
+		"@zdkrr"
+	],
+	"ignoreSystemChats": false,
+	"enableChatSoundCooldown": true,
+	"chatSoundCooldown": 0.5
+}

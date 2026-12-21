@@ -1,0 +1,8 @@
+
+Recommended with Entity Model Features & Entity Texture Features.
+
+Changes:
+- fixed baby pigs 26.1+
+- fixed baby villager model 26.1+
+- removed unecessary properties files
+- updated pack meta files

@@ -1,0 +1,246 @@
+{
+  "enabled": true,
+  "general": {
+    "smoothness": 2,
+    "modPriority": 100,
+    "letOthersControlArms": true,
+    "betterCombatLibrary": "AUTO"
+  },
+  "procedural": {
+    "bodyLean": true,
+    "bodyLeanDegrees": 12,
+    "bodyJelly": false,
+    "bodyJellyStrength": 50,
+    "lanternAnimation": false,
+    "cemAnimation": true
+  },
+  "itemAnims": {
+    "rules": [
+      {
+        "item": "minecraft:torch",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:soul_torch",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:copper_torch",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "HOLD_LIGHT"
+      },
+      {
+        "item": "minecraft:redstone_torch",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "HOLD_LIGHT"
+      },
+      {
+        "item": "minecraft:lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:lantern",
+        "match": "EXACT",
+        "type": "SWING",
+        "swingKind": "PUNCH",
+        "customClip": "",
+        "animation": "PICKAXE"
+      },
+      {
+        "item": "minecraft:soul_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:soul_lantern",
+        "match": "EXACT",
+        "type": "SWING",
+        "swingKind": "PUNCH",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:copper_lantern",
+        "match": "EXACT",
+        "type": "SWING",
+        "swingKind": "PUNCH",
+        "customClip": "",
+        "animation": "DEFAULT_PUNCH"
+      },
+      {
+        "item": "minecraft:exposed_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:exposed_copper_lantern",
+        "match": "EXACT",
+        "type": "SWING",
+        "swingKind": "PUNCH",
+        "customClip": "",
+        "animation": "DEFAULT_PUNCH"
+      },
+      {
+        "item": "minecraft:weathered_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:weathered_copper_lantern",
+        "match": "EXACT",
+        "type": "SWING",
+        "swingKind": "PUNCH",
+        "customClip": "",
+        "animation": "DEFAULT_PUNCH"
+      },
+      {
+        "item": "minecraft:oxidized_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "HOLD_LIGHT"
+      },
+      {
+        "item": "minecraft:oxidized_copper_lantern",
+        "match": "EXACT",
+        "type": "SWING",
+        "swingKind": "PUNCH",
+        "customClip": "",
+        "animation": "DEFAULT_PUNCH"
+      },
+      {
+        "item": "minecraft:waxed_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:waxed_exposed_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:waxed_weathered_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:waxed_oxidized_copper_lantern",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:compass",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:recovery_compass",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      },
+      {
+        "item": "minecraft:clock",
+        "match": "EXACT",
+        "type": "HOLD",
+        "swingKind": "SWORD",
+        "customClip": "",
+        "animation": "VANILLA"
+      }
+    ]
+  },
+  "animations": {
+    "groundMove": true,
+    "sneak": true,
+    "jump": true,
+    "fall": true,
+    "swim": true,
+    "elytra": true,
+    "climb": true,
+    "crawl": true,
+    "walkBack": true,
+    "stepDown": true,
+    "sprintStop": false,
+    "idleSpecial": true,
+    "heldItemIdle": true,
+    "horseRiding": true,
+    "boatRiding": true,
+    "bounce": true,
+    "swapHands": true
+  },
+  "tools": {
+    "punch": true,
+    "sword": true,
+    "pickaxe": true,
+    "axe": true,
+    "shovel": true,
+    "hoe": true,
+    "bow": true,
+    "crossbow": true,
+    "shield": true,
+    "map": false,
+    "eating": false,
+    "spyglass": false,
+    "tootHorn": true,
+    "brush": true,
+    "tridentThrow": true,
+    "tridentAttack": true,
+    "mace": false,
+    "spear": false
+  },
+  "emfShieldPersisted": false,
+  "emfShieldOwnedIds": []
+}

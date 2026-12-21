@@ -1,0 +1,17 @@
+{
+  "animationPackSelections": {
+    "kind:bucket": "pack:punchy:punchy",
+    "kind:sword": "pack:file/hyperpunchy-v2.5+.zip",
+    "kind:empty_hand": "pack:file/§5untitled §6punchies §fv1.1.zip",
+    "kind:axe": "pack:file/hyperpunchy-v2.5+.zip",
+    "kind:spear": "pack:file/hyperpunchy-v2.5+.zip",
+    "kind:mace": "pack:punchy:punchy",
+    "kind:bow": "pack:file/punchy refined.zip",
+    "kind:pickaxe": "pack:file/punchy refined (1).zip",
+    "kind:shovel": "pack:file/punchy refined.zip",
+    "kind:hoe": "pack:file/§5untitled §6punchies §fv1.1.zip",
+    "kind:trident": "pack:punchy:punchy"
+  },
+  "animationPackTypeSelections": {},
+  "mixSpecificForceOverride": {}
+}

@@ -1,0 +1,12 @@
+{
+  "barsPercent": 15.0,
+  "smoothMs": 140,
+  "mouseWheelEnabled": true,
+  "hideHudDuringZoom": true,
+  "enableCinematicCamera": false,
+  "toggleMode": false,
+  "startingZoom": 3.0,
+  "minZoomMultiplier": 0.1,
+  "maxZoomMultiplier": 1.0,
+  "wheelStep": 0.05
+}

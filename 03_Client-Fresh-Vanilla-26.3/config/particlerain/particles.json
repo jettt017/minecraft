@@ -1,0 +1,30 @@
+{
+  "rain": {},
+  "vertical_fog_after_rain": {
+    "enabled": false
+  },
+  "splatter": {},
+  "skittering_dust": {},
+  "smoke": {},
+  "heavy_snow": {},
+  "vertical_fog": {
+    "enabled": false
+  },
+  "streak": {},
+  "fog_after_rain": {
+    "enabled": false
+  },
+  "shrub": {
+    "enabled": false
+  },
+  "ripple": {},
+  "snow": {},
+  "heavy_rain": {},
+  "dust": {},
+  "dust_haze": {
+    "enabled": false
+  },
+  "fog": {
+    "enabled": false
+  }
+}

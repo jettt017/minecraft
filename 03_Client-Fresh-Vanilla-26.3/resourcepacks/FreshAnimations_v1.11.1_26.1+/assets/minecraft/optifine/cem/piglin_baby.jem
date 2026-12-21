@@ -1,0 +1,26 @@
+{"credit":"Created by FreshLX for Fresh Animations","textureSize":[64,64],"models":[{"part":"head","id":"head","invertAxis":"xy","translate":[0,0,0],"submodels":[{"id":"Created_by_FreshLX_for_Fresh_Animations","invertAxis":"xy","translate":[0,0,0]}],"animations":[{"varb.21_2_plus":"true","varb.baby_model":"true"}]},{"part":"root","id":"root","invertAxis":"xy","translate":[0,0,0],"model":"piglin_animations.jpm"},{"part":"headwear","id":"headwear","invertAxis":"xy","translate":[0,-9,0],"submodels":[{"id":"head2","invertAxis":"xy","translate":[0,9,0],"boxes":[{"coordinates":[-4.5,0,-3.5,9,6,7],"textureOffset":[0,0]}],"submodels":[{"id":"nose","invertAxis":"xy","translate":[0,1.5,-3.5],"boxes":[{"coordinates":[-1.5,-1.5,-1,3,3,1],"textureOffset":[21,30]}]},{"id":"left_ear2","invertAxis":"xy","translate":[-4.5,4.5,0],"boxes":[{"coordinates":[-0.75,-5.5,-2,1,6,4],"textureOffset":[0,21]}]},{"id":"right_ear2","invertAxis":"xy","translate":[4.5,4.5,0],"boxes":[{"coordinates":[-0.25,-5.5,-2,1,6,4],"textureOffset":[18,13]}]},{"id":"tusks","invertAxis":"xy","translate":[0,1,-3.5]},{"id":"eyes","invertAxis":"xy","translate":[0,4,-3.5],"submodels":[{"id":"r_pupil","invertAxis":"xy","translate":[1.5,-1,0],"boxes":[{"coordinates":[0,0,-0.002,1,1,0],"uvNorth":[16,14,17,15]}]},{"id":"l_pupil","invertAxis":"xy","translate":[-1.5,-1,0],"boxes":[{"coordinates":[-1,0,-0.002,1,1,0],"uvNorth":[20,14,21,15]}]}]}]}]},{"part":"body","id":"body","invertAxis":"xy","translate":[0,-6,0.5],"boxes":[{"coordinates":[-3,4,-1.5,6,5,3],"textureOffset":[0,13]}]},
+{
+	"part": "right_arm",
+	"id": "right_arm",
+	"invertAxis": "xy",
+	"translate": [-4, -9, 0],
+	"boxes": [
+		{"coordinates": [3, 4, -1.5, 2, 5, 3], "textureOffset": [10, 30]}
+	],
+	"attachments": {
+		"right_handheld_item": [4, 8, 0]
+	}
+},
+{
+	"part": "left_arm",
+	"id": "left_arm",
+	"invertAxis": "xy",
+	"translate": [4, -9, 0],
+	"boxes": [
+		{"coordinates": [-5, 4, -1.5, 2, 5, 3], "textureOffset": [28, 13]}
+	],
+	"attachments": {
+		"left_handheld_item": [-4, 8, 0]
+	}
+},
+{"part":"left_leg","id":"left_leg","invertAxis":"xy","translate":[1.5,-4,0],"boxes":[{"coordinates":[-3,0,-1.5,3,4,3],"textureOffset":[10,23]}]},{"part":"right_leg","id":"right_leg","invertAxis":"xy","translate":[-1.5,-4,0],"boxes":[{"coordinates":[0,0,-1.5,3,4,3],"textureOffset":[22,23]}]},{"part":"left_ear_r1","id":"left_ear_r1","invertAxis":"xy","translate":[0,0,0]},{"part":"right_ear_r1","id":"right_ear_r1","invertAxis":"xy","translate":[0,0,0]}]}

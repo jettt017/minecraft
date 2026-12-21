@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "trackingMode": "COMBINED",
+  "maxDurationSeconds": 60,
+  "maxSteps": 50,
+  "minDistanceForStep": 1.0,
+  "type": "TERRAIN",
+  "typeChosen": true,
+  "markerSize": 0.2,
+  "maxOpacity": 0.6,
+  "surfaceShape": "DEFAULT",
+  "glow": false,
+  "hardSurfaceScuffs": false,
+  "maxRenderDistance": 48.0,
+  "deformationMaterials": {},
+  "enableRotation": true,
+  "enableAlternatingFeet": true,
+  "alternatingFootOffset": 0.15,
+  "stealthSneak": true
+}

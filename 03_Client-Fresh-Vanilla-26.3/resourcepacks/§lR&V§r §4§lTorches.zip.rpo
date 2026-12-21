@@ -1,0 +1,25 @@
+{
+    HMIOptions: {
+        runningTorchAnimation: true,
+        torchAmbientSound: true,
+        soulTorchWhispers: true,
+        torchSparks: true,
+        redstoneTorchDust: true,
+        campfireAmbientSound: true,
+        soulCampfireWhispers: true,
+        campfireSparks: true
+    },
+    extraOptions: {
+        fire_Rekindled_Flame_Colors: false,
+        torch_blocks_with_flames: true,
+        my_block_torch_particles: true,
+        my_soul_campfire_block: true,
+        lantern_outlines: false,
+        no_Shading: false
+    },
+    compatibilityOptions: {
+        fresh_Animations_Player_Enabled: true,
+        not_Enough_Animations_Enabled: true,
+        resource_Pack_Lanterns: true
+    }
+}
