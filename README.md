@@ -9,10 +9,10 @@ Seluruh file sudah diperbarui ke **Minecraft `26.3` (Fabric)** dan dipisahkan de
 1. **`01_Server-26.3-Siap-Upload`** (`24 file`, `37.18 MB`)  
    Upload seluruh file `.jar` di folder ini ke folder `/mods` di panel server **Basic 4 GB**.
    * **Versi Server yang Dipilih di Panel:** Minecraft **`26.3`** | Loader: **Fabric `0.20.1`** (minimal `0.19.5`) | **Java `25`**.
-2. **`02_Client-Actions-and-Better-26.3`** (`85 file mods`, `35 resourcepacks`, `shaderpacks`, `config` — `258.94 MB`)  
-   Paket **Actions & Better `3.3-26.3`** lengkap + sudah ditambahkan **`Xaero's Minimap 26.6.3`**, **`Xaero's World Map 1.47.3`**, **`AppleSkin 3.0.10`**, dan **`Jade 26.3.5`** di folder `mods/`. *(Sudah termasuk `Mouse Tweaks 2.31` & `Simple Voice Chat 2.6.28`).*
-3. **`03_Client-Fresh-Vanilla-26.3`** (`124 file mods`, `54 resourcepacks`, `shaderpacks`, `config` — `246.77 MB`)  
-   Paket **FreshVanilla `v7.0` (`26.3`)** lengkap + sudah diperbarui **`Xaero's Minimap 26.6.3`** & **`Xaero's World Map 1.47.3`**, serta ditambahkan **`Simple Voice Chat 2.6.28`**, **`Mouse Tweaks 2.31`**, dan **`Jade 26.3.5`** di folder `mods/`. *(Sudah termasuk `AppleSkin 3.0.10`).*
+2. **`02_Client-Actions-and-Better-26.3`** (`86 file mods`, `35 resourcepacks`, `shaderpacks`, `config` — `259.47 MB`)  
+   Paket **Actions & Better `3.3-26.3`** lengkap + sudah ditambahkan **`Xaero's Minimap 26.6.3`**, **`Xaero's World Map 1.47.3`**, **`AppleSkin 3.0.10`**, **`Jade 26.3.5`**, **`Iris 1.12.3`**, dan **`XPlus Autofish 2.0.0`** di folder `mods/`. *(Sudah termasuk `Mouse Tweaks 2.31` & `Simple Voice Chat 2.6.27`).*
+3. **`03_Client-Fresh-Vanilla-26.3`** (`125 file mods`, `54 resourcepacks`, `shaderpacks`, `config` — `246.93 MB`)  
+   Paket **FreshVanilla `v7.0` (`26.3`)** lengkap + sudah diperbarui **`Xaero's Minimap 26.6.3`** & **`Xaero's World Map 1.47.3`**, serta ditambahkan **`Simple Voice Chat 2.6.28`**, **`Mouse Tweaks 2.31`**, **`Jade 26.3.5`**, dan **`XPlus Autofish 2.0.0`** di folder `mods/`. *(Sudah termasuk `AppleSkin 3.0.10`).*
 4. **`04_Installer-Mrpack-dan-Opsional`** (`66.82 MB`)  
    Berisi file `.mrpack` asli (*Actions & Better `3.3-26.3.mrpack`* dan *FreshVanilla `26.3 (v7.0).mrpack`*) jika pakai Prism Launcher / Modrinth App, serta `c2me-fabric-mc26.3-0.4.2-alpha.0.126.jar` *(sengaja TIDAK dimasukkan ke folder server karena status Alpha & agresif di CPU 200% Basic)*.
 
@@ -51,7 +51,7 @@ Seluruh file sudah diperbarui ke **Minecraft `26.3` (Fabric)** dan dipisahkan de
 
 ## Ringkasan 2 Pilihan Client di PC Pemain (Pilih Salah Satu!)
 
-Kedua modpack client ini sama-sama sudah **versi `26.3`**, sudah disiapkan **lengkap** (`mods`, `resourcepacks`, `shaderpacks`, `config`), sudah dilengkapi **`Xaero's Minimap 26.6.3` + `Xaero's World Map 1.47.3` + `AppleSkin` + `Mouse Tweaks` + `Jade`**, dan sama-sama kompatibel dengan **`Simple Voice Chat`** di server!
+Kedua modpack client ini sama-sama sudah **versi `26.3`**, sudah disiapkan **lengkap** (`mods`, `resourcepacks`, `shaderpacks`, `config`), sudah dilengkapi **`Xaero's Minimap 26.6.3` + `Xaero's World Map 1.47.3` + `AppleSkin` + `Mouse Tweaks` + `Jade` + `XPlus Autofish`**, dan sama-sama kompatibel dengan **`Simple Voice Chat`** di server!
 
 * **Jika ingin yang lebih ringan di laptop:** Copy isi `03_Client-Fresh-Vanilla-26.3` ke folder instance Minecraft `26.3` (Fabric `0.20.1` / `0.19.5`).
 * **Jika ingin visual/suara paling lengkap (seperti modpack lamamu):** Copy isi `02_Client-Actions-and-Better-26.3` ke folder instance Minecraft `26.3` (Fabric `0.20.1`).
